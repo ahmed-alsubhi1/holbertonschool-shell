@@ -1,7 +1,9 @@
 # Basics
 
+
 - 0-current_working_directory: prints the absolute path of the current working directory.
 - 1-listit: displays the contents list of the current directory.
 - 2-bring_me_home: changes the working directory to the user's home directory.
 - 3-listfiles: displays the contents of the current directory in a long format.
 - 4-listmorefiles: displays the contents of the current directory, including hidden files, in a long format.
+- 5-listfilesdigitonly: displays the contents of the current directory, including hidden files, in a long format with numeric user and group IDs.
