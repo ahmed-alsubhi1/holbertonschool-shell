@@ -17,3 +17,4 @@
 - 13-symbolic_link: creates a symbolic link to /bin/ls named __ls__ in the current working directory.
 - 14-copy_html: copies all HTML files from the current directory to its parent, only those that are missing or newer.
 - 15-lets_move: moves all files beginning with an uppercase letter to /tmp/u.
+- 16-clean_emacs: deletes all files in the current working directory that end with ~.
