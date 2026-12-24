@@ -14,3 +14,4 @@
 - 11-binary_to_decimal: converts a number from base 2 stored in the environment variable BINARY to base 10.
 - 12-combinations: prints all possible combinations of two lowercase letters, except oo.
 - 13-print_float: prints a number stored in the environment variable NUM with two decimal places.
+- 14-decimal_to_hexadecimal: converts a number from base 10 stored in the environment variable DECIMAL to base 16.
